@@ -1,0 +1,21 @@
+├── backend\
+│   ├── app.py
+│   ├── database.py
+│   └── .env
+├── frontend\
+│   ├── html\
+│   │   ├── index.html
+│   │   ├── login.html
+│   │   ├── register.html
+│   │   └── admin.html
+│   ├── css\
+│   │   ├── style.css
+│   │   └── auth.css
+│   └── js\
+│  
+├── images\
+│   ├── 1.jpg
+│   ├── 2.jpg
+│   ├── ...
+│   └── sous4.jpg
+└── store.db
